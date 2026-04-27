@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produk - Bit Bloom</title>
+
+<style>
+body{
+margin:0;
+font-family:'Segoe UI';
+background:linear-gradient(135deg,#fff0f6,#e0f7ff);
+}
+
+header{
+background:#ff9ff3;
+padding:20px;
+text-align:center;
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+background:white;
+padding:10px;
+}
+
+nav a{
+text-decoration:none;
+color:#555;
+font-weight:bold;
+}
+
+.info{
+text-align:center;
+margin:20px;
+padding:15px;
+background:white;
+border-radius:15px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+color:#ff6b81;
+font-weight:bold;
+animation:fade 1s;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+padding:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:150px;
+object-fit:contain;
+background:#fff;
+border-radius:15px;
+margin-bottom:10px;
+}
+
+.price{
+color:#ff6b81;
+font-weight:bold;
+margin:10px 0;
+}
+
+input{
+width:60px;
+padding:6px;
+text-align:center;
+border-radius:10px;
+border:1px solid #ccc;
+margin-bottom:10px;
+}
+
+.btn{
+background:#ff6b81;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+background:#ff85a2;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>📚 Produk Bit Bloom</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="produk.html">Produk</a>
+<a href="tentang.html">Tentang</a>
+</nav>
+
+<div class="info">
+✨ Cara membeli: Masukkan jumlah buku yang ingin dibeli, lalu klik <b>Beli Sekarang</b> 
+<br>
+Bisa Ambil di Tempat dan Pengiriman paket, Konfirmasi alamatmu dengan admin di WhatsApp yaa! 💖
+</div>
+
+<section class="products">
+   <!-- CONTOH PERBAIKAN (SEMUA PRODUK SUDAH DISESUAIKAN) -->
+
+<div class="card">
+    <img src="Buku Mengenal Benda untuk PAUD dan TK_012121.png">
+    <h3>🎨 Buku Mengenal Benda</h3>
+    <p>Buku Belajar Mengenal Benda</p>
+    <div class="price">Rp23.000</div>
+    <input type="number" id="qty1" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Buku Mengenal Benda',23000,'qty1')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="Buku Penjumlahan untuk PAUD dan TK(1)_011929.png">
+    <h3>Buku Belajar Berhitung</h3>
+    <p>Buku Penjumlahan untuk PAUD dan TK</p>
+    <div class="price">Rp20.000</div>
+    <input type="number" id="qty2" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Buku Belajar Berhitung',20000,'qty2')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="cover buku belajar menulis angka_094246.png">
+    <h3>2️⃣ Buku Belajar Menulis Angka</h3>
+    <p>Buku untuk latihan belajar menulis angka</p>
+    <div class="price">Rp25.000</div>
+    <input type="number" id="qty3" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Buku Menulis Angka',25000,'qty3')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="cover modul pembelajaran anak_101846.png">
+    <h3>Buku Modul Pembelajaran</h3>
+    <p>Belajar menyenangkan bersama modul belajar anak</p>
+    <div class="price">Rp25.000</div>
+    <input type="number" id="qty4" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Buku Modul Pembelajaran',25000,'qty4')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="arin1.jpeg">
+    <h3>🧸 Buku Mewarnai Hewan</h3>
+    <p>Belajar Mewarnai sambil Mengenal hewan</p>
+    <div class="price">Rp25.000</div>
+    <input type="number" id="qty5" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Buku Mewarnai Hewan',25000,'qty5')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="arin2.jpeg">
+    <h3>🌈 Buku Aktivitas Anak</h3>
+    <p>Belajar seru dengan buku aktivitas</p>
+    <div class="price">Rp25.000</div>
+    <input type="number" id="qty6" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Buku Aktivitas Anak',25000,'qty6')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="mewarnai.png">
+    <h3>🎨 Coloring Book</h3>
+    <p>Mewarnai sambil belajar</p>
+    <div class="price">Rp23.000</div>
+    <input type="number" id="qty7" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Coloring Book',23000,'qty7')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="buku tulis.png">
+    <h3>📝 Notebook</h3>
+    <p>Buku catatan hewan untuk anak</p>
+    <div class="price">Rp10.000</div>
+    <input type="number" id="qty8" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Notebook',10000,'qty8')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="arin 3.jpeg">
+    <h3>📝 Notebook</h3>
+    <p>Buku catatan</p>
+    <div class="price">Rp10.000</div>
+    <input type="number" id="qty9" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Notebook',10000,'qty9')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="arin4.jpeg">
+    <h3>📝 Buku Jurnal</h3>
+    <p>Buku jurnal selama 1 bulan</p>
+    <div class="price">Rp10.000</div>
+    <input type="number" id="qty10" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Buku Jurnal',10000,'qty10')">Beli Sekarang</button>
+    </div>
+    
+    <div class="card">
+    <img src="my produktive jurney.png">
+    <h3>📝 Productive Journey</h3>
+    <p>Buku jurnal selama 1 Tahun</p>
+    <div class="price">Rp18.000</div>
+    <input type="number" id="qty11" value="1" min="1">
+    <br>
+    <button class="btn" onclick="beli('Productive Journey',18000,'qty11')">Beli Sekarang</button>
+    </div>
+</section>
+
+<script>
+function beli(nama, harga, qtyId){
+    let qty = document.getElementById(qtyId).value;
+    let total = harga * qty;
+
+    let pesan = `Halo, saya ingin membeli:%0A` +
+                `📚 Buku: ${nama}%0A` +
+                `🛒 Jumlah: ${qty}%0A` +
+                `💰 Total: Rp${total}`;
+
+    let url = `https://wa.me/62895394930109?text=${pesan}`;
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bit Bloom - Home</title>
+
+<style>
+body{margin:0;font-family:'Segoe UI';background:linear-gradient(135deg,#fff0f6,#e0f7ff);}
+header{background:#ff9ff3;padding:20px;text-align:center;color:white;font-size:28px;font-weight:bold;}
+nav{display:flex;justify-content:center;gap:20px;background:white;padding:10px;}
+nav a{text-decoration:none;color:#555;font-weight:bold;}
+nav a:hover{color:#ff9ff3;}
+.hero{text-align:center;padding:80px 20px;}
+.hero h1{font-size:42px;color:#ff6b81;}
+.btn{background:#ff6b81;color:white;padding:12px 25px;border:none;border-radius:30px;cursor:pointer;}
+
+.bubble{
+position:absolute;
+border-radius:50%;
+opacity:0.3;
+animation:float 6s infinite;
+}
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-30px);}
+100%{transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>🌸 BIT BLOOM 🌸</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="produk.html">Produk</a>
+<a href="tentang.html">Tentang</a>
+</nav>
+
+<div class="bubble" style="width:60px;height:60px;background:#ff9ff3;top:100px;left:50px;"></div>
+<div class="bubble" style="width:40px;height:40px;background:#54a0ff;top:200px;right:80px;"></div>
+
+<section class="hero">
+<h1>Belajar Jadi Seru! 🎨</h1>
+<p>Buku lucu dan interaktif untuk anak usia dini ✨</p>
+<a href="produk.html"><button class="btn">Lihat Buku 📚</button></a>
+</section>
+
+</body>
+</html>
